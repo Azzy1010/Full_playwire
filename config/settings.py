@@ -1,0 +1,17 @@
+BROWSER = "chromium"
+ENABLE_VIDEO = False
+time_out = 30
+HEADLESS = False
+maximum_screen = ["--start-maximized"]
+retries = 0
+PROFILE = "path"
+DARK_MODE = True
+platform  = "Web"
+WINDOW_X = 500
+WINDOW_Y = 271
+WINDOW_W = 1559
+WINDOW_H = 850
+WINDOW_MAXIMIZED = False
+SPLITTER_TOP = [829, 432]
+SPLITTER_MAIN = [349, 0]
+SPLITTER_CONSOLE = [393]
